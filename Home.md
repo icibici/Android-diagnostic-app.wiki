@@ -10,4 +10,5 @@ http://www.instructables.com/id/DIY-EEG-and-ECG-Circuit/
 http://commons.apache.org/proper/commons-math/apidocs/org/apache/commons/math3/transform/FastFourierTransformer.html
 https://github.com/JorenSix/TarsosDSP
 
+http://answers.unity3d.com/questions/1118259/unity-android-input-manager-service.html
 
